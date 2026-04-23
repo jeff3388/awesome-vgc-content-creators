@@ -4,7 +4,7 @@
 
 Maintained by the community. Pull requests welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
-**Last updated:** 2026-04-08 · Regulation G (2025 Season)
+**Last updated:** 2026-04-23 · Regulation I (2026 Season)
 
 ---
 
@@ -107,6 +107,19 @@ Where to watch and follow official VGC events.
 | [RK9.gg](https://rk9.gg) | Tournament brackets, pairings, and team lists for official events |
 | [Limitless VGC](https://www.limitlessvgc.com) | Online tournament brackets and results |
 | [Pokémon GO Stadium](https://gostadium.club) | Aggregated VGC event calendar |
+
+---
+
+## Regulation I — New Resources (2026)
+
+Content covering the Regulation I format (2 restricted legendaries, April 2026+).
+
+| Resource | Description | Format |
+|----------|-------------|--------|
+| [Pikalytics — Reg I](https://pikalytics.com/pokedex/gen9vgc2026regi) | Live usage stats for Regulation I ranked ladder — restricted pair frequencies, spreads, teammates | Web |
+| [Smogon VGC Reg I Forum](https://www.smogon.com/forums/forums/vgc.197/) | Strategy articles and team reports as the Reg I meta develops | Forum |
+| [Limitless VGC Reg I](https://www.limitlessvgc.com) | Online tournament team reports from early Reg I cups | Web |
+| [awesome-vgc-restricted-pairs](https://github.com/twjojo/awesome-vgc-restricted-pairs) | Deep synergy analysis for every viable Reg I restricted pair (S/A/B tier) with JSON data | GitHub |
 
 ---
 
